@@ -51,3 +51,6 @@ Testability: Business logic can be tested independently of the infrastructure (e
 Maintainability: Code changes in one layer don’t affect other layers. For instance, you can swap out a database or an external service without changing the core logic.
 Separation of concerns: Each layer has a specific responsibility, making it easier to understand and manage code.
 Flexibility: Allows for easier scalability, as individual layers can evolve independently.
+
+
+_Last checked: 10 December 2026_
